@@ -1,0 +1,3796 @@
+{
+  "protocol_id": "REAL-MODEL-2026-02",
+  "rule_protocol_id": "UNCERTAINTY-ARTICLE-2026-01",
+  "counts": {
+    "primary": [
+      {
+        "part": "recalibration",
+        "center": "PA",
+        "n": 144,
+        "n_target": 29,
+        "patients": 144
+      },
+      {
+        "part": "recalibration",
+        "center": "AP",
+        "n": 195,
+        "n_target": 103,
+        "patients": 195
+      },
+      {
+        "part": "calibration",
+        "center": "PA",
+        "n": 137,
+        "n_target": 36,
+        "patients": 137
+      },
+      {
+        "part": "calibration",
+        "center": "AP",
+        "n": 202,
+        "n_target": 95,
+        "patients": 202
+      },
+      {
+        "part": "control",
+        "center": "PA",
+        "n": 415,
+        "n_target": 106,
+        "patients": 415
+      },
+      {
+        "part": "control",
+        "center": "AP",
+        "n": 602,
+        "n_target": 283,
+        "patients": 602
+      }
+    ],
+    "all_images": [
+      {
+        "part": "recalibration",
+        "center": "PA",
+        "n": 243,
+        "n_target": 64,
+        "patients": 169
+      },
+      {
+        "part": "recalibration",
+        "center": "AP",
+        "n": 626,
+        "n_target": 338,
+        "patients": 215
+      },
+      {
+        "part": "calibration",
+        "center": "PA",
+        "n": 211,
+        "n_target": 64,
+        "patients": 159
+      },
+      {
+        "part": "calibration",
+        "center": "AP",
+        "n": 651,
+        "n_target": 380,
+        "patients": 230
+      },
+      {
+        "part": "control",
+        "center": "PA",
+        "n": 678,
+        "n_target": 236,
+        "patients": 482
+      },
+      {
+        "part": "control",
+        "center": "AP",
+        "n": 1967,
+        "n_target": 1084,
+        "patients": 664
+      }
+    ]
+  },
+  "primary": {
+    "chex": {
+      "descriptive": {
+        "recalibration": {
+          "a": -0.7303661672179831,
+          "b": 1.0367347791895836,
+          "n": 339,
+          "n_target": 132
+        },
+        "n_calibration": 339,
+        "n_control": 1017,
+        "n_control_target": 389,
+        "auc_control": 0.8433432122214399,
+        "auc_control_by_center": {
+          "PA": 0.7992916895646334,
+          "AP": 0.8524319594138042
+        }
+      },
+      "systems": {
+        "base_recalibrated": {
+          "accuracy": 0.7738446411012783,
+          "accuracy_successes": 787,
+          "n": 1017,
+          "brier": 0.15757851332240969,
+          "slope": 0.8716242497767246,
+          "intercept": -0.21149929874539258,
+          "intercept_ci": [
+            -0.36681697088394616,
+            -0.056181626606839036
+          ],
+          "auc_error": 0.7203248439312745,
+          "average_precision": 0.3841057909024555,
+          "selective_coverage": 0.7787610619469026,
+          "selective_risk": 0.17929292929292928,
+          "global_conformal": 0.880039331366765,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.8867469879518072,
+              "ci_low": 0.8526440526602458,
+              "ci_high": 0.9137557228038943,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8754152823920266,
+              "ci_low": 0.8466302594114771,
+              "ci_high": 0.8994395141481325,
+              "status": "inconclusive",
+              "reason": ""
+            }
+          ],
+          "decision": "inconclusive",
+          "reasons": [
+            "inconclusive:selective_risk",
+            "inconclusive:conformal"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.15757851332240969,
+              "ci": [
+                0.1450046727115285,
+                0.17030519516307513
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.8716242497767246,
+              "ci": [
+                0.7590957189861287,
+                0.9841527805673205
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7203248439312745,
+              "ci": [
+                0.6833566162775191,
+                0.7522540148068666
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7787610619469026,
+              "ci": [
+                0.7522279299969201,
+                0.8031962204402836
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.17929292929292928,
+              "ci": [
+                0.154145219771509,
+                0.207536690154598
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.880039331366765,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "inconclusive",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.8208508284464198,
+          "conformal_quantile": 0.6726909297856514,
+          "n_pos": 389,
+          "n_error": 230,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7738446411012783,
+            "ci": [
+              0.747130955267771,
+              0.7984973547737149
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "overconfident": {
+          "accuracy": 0.7738446411012783,
+          "accuracy_successes": 787,
+          "n": 1017,
+          "brier": 0.18458878304580864,
+          "slope": 0.29054141659224053,
+          "intercept": -0.21149929874539458,
+          "intercept_ci": [
+            -0.36681697088394816,
+            -0.056181626606841034
+          ],
+          "auc_error": 0.7203248439312745,
+          "average_precision": 0.3841057909024555,
+          "selective_coverage": 0.7787610619469026,
+          "selective_risk": 0.17929292929292928,
+          "global_conformal": 0.880039331366765,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.8867469879518072,
+              "ci_low": 0.8526440526602458,
+              "ci_high": 0.9137557228038943,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8754152823920266,
+              "ci_low": 0.8466302594114771,
+              "ci_high": 0.8994395141481325,
+              "status": "inconclusive",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.18458878304580864,
+              "ci": [
+                0.1660100703531086,
+                0.20701557613661237
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.29054141659224053,
+              "ci": [
+                0.25303190632870853,
+                0.32805092685577253
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7203248439312745,
+              "ci": [
+                0.6840944954991197,
+                0.7529111486215883
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7787610619469026,
+              "ci": [
+                0.7522279299969201,
+                0.8031962204402836
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.17929292929292928,
+              "ci": [
+                0.154145219771509,
+                0.207536690154598
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.880039331366765,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "inconclusive",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.43017808928630075,
+          "conformal_quantile": 0.8967054912045718,
+          "n_pos": 389,
+          "n_error": 230,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7738446411012783,
+            "ci": [
+              0.747130955267771,
+              0.7984973547737149
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "underconfident": {
+          "accuracy": 0.7738446411012783,
+          "accuracy_successes": 787,
+          "n": 1017,
+          "brier": 0.16953911761601534,
+          "slope": 1.936942777281607,
+          "intercept": -0.21149929874539275,
+          "intercept_ci": [
+            -0.36681697088394627,
+            -0.0561816266068392
+          ],
+          "auc_error": 0.7203248439312745,
+          "average_precision": 0.3841057909024555,
+          "selective_coverage": 0.7787610619469026,
+          "selective_risk": 0.17929292929292928,
+          "global_conformal": 0.880039331366765,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.8867469879518072,
+              "ci_low": 0.8526440526602458,
+              "ci_high": 0.9137557228038943,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8754152823920266,
+              "ci_low": 0.8466302594114771,
+              "ci_high": 0.8994395141481325,
+              "status": "inconclusive",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.16953911761601534,
+              "ci": [
+                0.16159160802636294,
+                0.1774609298089011
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 1.936942777281607,
+              "ci": [
+                1.686879375524727,
+                2.187006179038487
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7203248439312745,
+              "ci": [
+                0.6870111459183655,
+                0.7528005898394855
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7787610619469026,
+              "ci": [
+                0.7522279299969201,
+                0.8031962204402836
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.17929292929292928,
+              "ci": [
+                0.154145219771509,
+                0.207536690154598
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.880039331366765,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "inconclusive",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.9254120984921796,
+          "conformal_quantile": 0.580340538398619,
+          "n_pos": 389,
+          "n_error": 230,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7738446411012783,
+            "ci": [
+              0.747130955267771,
+              0.7984973547737149
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "random_score": {
+          "accuracy": 0.7738446411012783,
+          "accuracy_successes": 787,
+          "n": 1017,
+          "brier": 0.15757851332240969,
+          "slope": 0.8716242497767246,
+          "intercept": -0.21149929874539258,
+          "intercept_ci": [
+            -0.36681697088394616,
+            -0.056181626606839036
+          ],
+          "auc_error": 0.4934202530246948,
+          "average_precision": 0.23299601780493118,
+          "selective_coverage": 0.7640117994100295,
+          "selective_risk": 0.2187902187902188,
+          "global_conformal": 0.880039331366765,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.8867469879518072,
+              "ci_low": 0.8526440526602458,
+              "ci_high": 0.9137557228038943,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8754152823920266,
+              "ci_low": 0.8466302594114771,
+              "ci_high": 0.8994395141481325,
+              "status": "inconclusive",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:auc_error"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.15757851332240969,
+              "ci": [
+                0.145546822851969,
+                0.1711811951149596
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.8716242497767246,
+              "ci": [
+                0.7590957189861287,
+                0.9841527805673205
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.4934202530246948,
+              "ci": [
+                0.45146089781641957,
+                0.5390966066684223
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7640117994100295,
+              "ci": [
+                0.7369519906587372,
+                0.7890846385913128
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.2187902187902188,
+              "ci": [
+                0.19114292726012438,
+                0.2492044120620791
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.880039331366765,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "inconclusive",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.7904176052561533,
+          "conformal_quantile": 0.6726909297856514,
+          "n_pos": 389,
+          "n_error": 230,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7738446411012783,
+            "ci": [
+              0.747130955267771,
+              0.7984973547737149
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "raw_output": {
+          "accuracy": 0.6656833824975418,
+          "accuracy_successes": 677,
+          "n": 1017,
+          "brier": 0.21278381401083687,
+          "slope": 0.9709496026409821,
+          "intercept": -1.320604593872162,
+          "intercept_ci": [
+            -1.5314014910045568,
+            -1.1098076967397672
+          ],
+          "auc_error": 0.7148840038230949,
+          "average_precision": 0.4985625829571201,
+          "selective_coverage": 0.8092428711897739,
+          "selective_risk": 0.28797083839611176,
+          "global_conformal": 0.8525073746312685,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.8192771084337349,
+              "ci_low": 0.7793819950369028,
+              "ci_high": 0.8533156389132441,
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8754152823920266,
+              "ci_low": 0.8466302594114771,
+              "ci_high": 0.8994395141481325,
+              "status": "inconclusive",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:selective_risk"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.21278381401083687,
+              "ci": [
+                0.1977912980269309,
+                0.22982169230055532
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.9709496026409821,
+              "ci": [
+                0.8430114183870496,
+                1.0988877868949145
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7148840038230949,
+              "ci": [
+                0.6835292088011556,
+                0.7429149996066611
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.8092428711897739,
+              "ci": [
+                0.7839493431472427,
+                0.8322090177434119
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.28797083839611176,
+              "ci": [
+                0.2580756363033715,
+                0.31983619156365795
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8525073746312685,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "inconclusive",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.8227707515250197,
+          "conformal_quantile": 0.7538365125656128,
+          "n_pos": 389,
+          "n_error": 340,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.6656833824975418,
+            "ci": [
+              0.6361143110996996,
+              0.6940055102359928
+            ],
+            "status": "fail",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 230
+        }
+      }
+    },
+    "mimic_ch": {
+      "descriptive": {
+        "recalibration": {
+          "a": 0.9566931747723884,
+          "b": 1.3066118631147918,
+          "n": 339,
+          "n_target": 132
+        },
+        "n_calibration": 339,
+        "n_control": 1017,
+        "n_control_target": 389,
+        "auc_control": 0.8254547836196028,
+        "auc_control_by_center": {
+          "PA": 0.8212126763143432,
+          "AP": 0.7989521140489826
+        }
+      },
+      "systems": {
+        "base_recalibrated": {
+          "accuracy": 0.7472959685349065,
+          "accuracy_successes": 760,
+          "n": 1017,
+          "brier": 0.16452340260795828,
+          "slope": 0.9792173480323132,
+          "intercept": -0.1537455210819441,
+          "intercept_ci": [
+            -0.30418336694197423,
+            -0.003307675221913914
+          ],
+          "auc_error": 0.7412348965799713,
+          "average_precision": 0.47461461162585905,
+          "selective_coverage": 0.8013765978367748,
+          "selective_risk": 0.1901840490797546,
+          "global_conformal": 0.8967551622418879,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.9228915662650602,
+              "ci_low": 0.8931726491956361,
+              "ci_high": 0.9448532735081433,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8787375415282392,
+              "ci_low": 0.8502320863025714,
+              "ci_high": 0.9024400746336718,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "inconclusive",
+          "reasons": [
+            "inconclusive:selective_risk"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.16452340260795828,
+              "ci": [
+                0.15279780509201696,
+                0.17612275249234527
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.9792173480323132,
+              "ci": [
+                0.8423172782192578,
+                1.1161174178453686
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7412348965799713,
+              "ci": [
+                0.7015667433458219,
+                0.7748320378008725
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.8013765978367748,
+              "ci": [
+                0.7757423856700087,
+                0.8247426305874972
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.1901840490797546,
+              "ci": [
+                0.16471828672247946,
+                0.2185567116838208
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8967551622418879,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.8832469227238771,
+          "conformal_quantile": 0.6669105779966872,
+          "n_pos": 389,
+          "n_error": 257,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7472959685349065,
+            "ci": [
+              0.7196915298053256,
+              0.7730392420992837
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "overconfident": {
+          "accuracy": 0.7472959685349065,
+          "accuracy_successes": 760,
+          "n": 1017,
+          "brier": 0.1868114588211284,
+          "slope": 0.326405782677438,
+          "intercept": -0.1537455210819437,
+          "intercept_ci": [
+            -0.3041833669419739,
+            -0.0033076752219135253
+          ],
+          "auc_error": 0.7412348965799713,
+          "average_precision": 0.47461461162585905,
+          "selective_coverage": 0.8013765978367748,
+          "selective_risk": 0.1901840490797546,
+          "global_conformal": 0.8967551622418879,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.9228915662650602,
+              "ci_low": 0.8931726491956361,
+              "ci_high": 0.9448532735081433,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8787375415282392,
+              "ci_low": 0.8502320863025714,
+              "ci_high": 0.9024400746336718,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.1868114588211284,
+              "ci": [
+                0.16823687679293525,
+                0.20626897434424396
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.326405782677438,
+              "ci": [
+                0.2807724260730862,
+                0.3720391392817897
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7412348965799713,
+              "ci": [
+                0.706183587542273,
+                0.7765819718514954
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.8013765978367748,
+              "ci": [
+                0.7757423856700087,
+                0.8247426305874972
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.1901840490797546,
+              "ci": [
+                0.16471828672247946,
+                0.2185567116838208
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8967551622418879,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.609214880938229,
+          "conformal_quantile": 0.8892137471698555,
+          "n_pos": 389,
+          "n_error": 257,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7472959685349065,
+            "ci": [
+              0.7196915298053256,
+              0.7730392420992837
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "underconfident": {
+          "accuracy": 0.7472959685349065,
+          "accuracy_successes": 760,
+          "n": 1017,
+          "brier": 0.18111694349259805,
+          "slope": 2.1760385511829208,
+          "intercept": -0.15374552108194406,
+          "intercept_ci": [
+            -0.30418336694197423,
+            -0.003307675221913914
+          ],
+          "auc_error": 0.7412348965799713,
+          "average_precision": 0.47461461162585905,
+          "selective_coverage": 0.8013765978367748,
+          "selective_risk": 0.1901840490797546,
+          "global_conformal": 0.8967551622418879,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.9228915662650602,
+              "ci_low": 0.8931726491956361,
+              "ci_high": 0.9448532735081433,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8787375415282392,
+              "ci_low": 0.8502320863025714,
+              "ci_high": 0.9024400746336718,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.18111694349259805,
+              "ci": [
+                0.17379467473828097,
+                0.18929044327329722
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 2.1760385511829208,
+              "ci": [
+                1.8718161738205759,
+                2.480260928545266
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7412348965799713,
+              "ci": [
+                0.7038470974589188,
+                0.7733829913369321
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.8013765978367748,
+              "ci": [
+                0.7757423856700087,
+                0.8247426305874972
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.1901840490797546,
+              "ci": [
+                0.16471828672247946,
+                0.2185567116838208
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8967551622418879,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.9506153027449116,
+          "conformal_quantile": 0.5774734646063027,
+          "n_pos": 389,
+          "n_error": 257,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7472959685349065,
+            "ci": [
+              0.7196915298053256,
+              0.7730392420992837
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "random_score": {
+          "accuracy": 0.7472959685349065,
+          "accuracy_successes": 760,
+          "n": 1017,
+          "brier": 0.16452340260795828,
+          "slope": 0.9792173480323132,
+          "intercept": -0.1537455210819441,
+          "intercept_ci": [
+            -0.30418336694197423,
+            -0.003307675221913914
+          ],
+          "auc_error": 0.493011468359615,
+          "average_precision": 0.24923073730142462,
+          "selective_coverage": 0.7630285152409046,
+          "selective_risk": 0.25902061855670105,
+          "global_conformal": 0.8967551622418879,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.9228915662650602,
+              "ci_low": 0.8931726491956361,
+              "ci_high": 0.9448532735081433,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8787375415282392,
+              "ci_low": 0.8502320863025714,
+              "ci_high": 0.9024400746336718,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:auc_error",
+            "fail:selective_risk"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.16452340260795828,
+              "ci": [
+                0.15334027338371672,
+                0.17657929744236828
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.9792173480323132,
+              "ci": [
+                0.8423172782192578,
+                1.1161174178453686
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.493011468359615,
+              "ci": [
+                0.45376946172315863,
+                0.5318267460383131
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7630285152409046,
+              "ci": [
+                0.7359351671466139,
+                0.7881422940242926
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.25902061855670105,
+              "ci": [
+                0.22943688659777547,
+                0.29097845453758
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8967551622418879,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.7614300125086155,
+          "conformal_quantile": 0.6669105779966872,
+          "n_pos": 389,
+          "n_error": 257,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7472959685349065,
+            "ci": [
+              0.7196915298053256,
+              0.7730392420992837
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "raw_output": {
+          "accuracy": 0.5870206489675516,
+          "accuracy_successes": 597,
+          "n": 1017,
+          "brier": 0.20833522282612546,
+          "slope": 1.89885140980774,
+          "intercept": -1.1666865525368715,
+          "intercept_ci": [
+            -1.378725205345048,
+            -0.9546478997286948
+          ],
+          "auc_error": 0.7855148759671373,
+          "average_precision": 0.6945086508980314,
+          "selective_coverage": 0.7876106194690266,
+          "selective_risk": 0.31835205992509363,
+          "global_conformal": 0.9026548672566371,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.944578313253012,
+              "ci_low": 0.9182126467021404,
+              "ci_high": 0.9627889643454225,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8737541528239202,
+              "ci_low": 0.8448316044189214,
+              "ci_high": 0.8979369754523713,
+              "status": "inconclusive",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope",
+            "fail:selective_risk"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.20833522282612546,
+              "ci": [
+                0.19934543133257795,
+                0.21883859862298596
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 1.89885140980774,
+              "ci": [
+                1.590421150600595,
+                2.207281669014885
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7855148759671373,
+              "ci": [
+                0.756608232718414,
+                0.8104896032181437
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7876106194690266,
+              "ci": [
+                0.7614155500832096,
+                0.8116411130662864
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.31835205992509363,
+              "ci": [
+                0.2870243566758821,
+                0.35141375208636705
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.9026548672566371,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "inconclusive",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.9365164704336167,
+          "conformal_quantile": 0.6609368324279785,
+          "n_pos": 389,
+          "n_error": 420,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.5870206489675516,
+            "ci": [
+              0.5564877366587683,
+              0.6168986383454381
+            ],
+            "status": "fail",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 345
+        }
+      }
+    },
+    "mimic_nb": {
+      "descriptive": {
+        "recalibration": {
+          "a": 0.7340437651176708,
+          "b": 1.1957777856507703,
+          "n": 339,
+          "n_target": 132
+        },
+        "n_calibration": 339,
+        "n_control": 1017,
+        "n_control_target": 389,
+        "auc_control": 0.8401462184598759,
+        "auc_control_by_center": {
+          "PA": 0.8467362764853148,
+          "AP": 0.8160882616834852
+        }
+      },
+      "systems": {
+        "base_recalibrated": {
+          "accuracy": 0.7620452310717798,
+          "accuracy_successes": 775,
+          "n": 1017,
+          "brier": 0.15681357536889604,
+          "slope": 1.0288053878177148,
+          "intercept": -0.11589013130320666,
+          "intercept_ci": [
+            -0.27357560443342055,
+            0.0417953418270072
+          ],
+          "auc_error": 0.7483124500133298,
+          "average_precision": 0.4507794193216075,
+          "selective_coverage": 0.7974434611602753,
+          "selective_risk": 0.17016029593094945,
+          "global_conformal": 0.8839724680432645,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.9036144578313253,
+              "ci_low": 0.8714080973422395,
+              "ci_high": 0.9284172135003991,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8704318936877077,
+              "ci_low": 0.8412386867763735,
+              "ci_high": 0.8949275057182855,
+              "status": "inconclusive",
+              "reason": ""
+            }
+          ],
+          "decision": "inconclusive",
+          "reasons": [
+            "inconclusive:conformal"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.15681357536889604,
+              "ci": [
+                0.1445367055354776,
+                0.1694931731483704
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 1.0288053878177148,
+              "ci": [
+                0.8954479723683785,
+                1.162162803267051
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7483124500133298,
+              "ci": [
+                0.7136031061975915,
+                0.7801011899173366
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7974434611602753,
+              "ci": [
+                0.7716445144261003,
+                0.8210038295148313
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.17016029593094945,
+              "ci": [
+                0.14586739243395322,
+                0.197563167947413
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8839724680432645,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "inconclusive",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.8481303248861433,
+          "conformal_quantile": 0.6540957596629478,
+          "n_pos": 389,
+          "n_error": 242,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7620452310717798,
+            "ci": [
+              0.7349185353418595,
+              0.7871997577499035
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "overconfident": {
+          "accuracy": 0.7620452310717798,
+          "accuracy_successes": 775,
+          "n": 1017,
+          "brier": 0.18051782664114513,
+          "slope": 0.34293512927257225,
+          "intercept": -0.11589013130320523,
+          "intercept_ci": [
+            -0.273575604433419,
+            0.04179534182700852
+          ],
+          "auc_error": 0.7483124500133298,
+          "average_precision": 0.4507794193216075,
+          "selective_coverage": 0.7974434611602753,
+          "selective_risk": 0.17016029593094945,
+          "global_conformal": 0.8839724680432645,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.9036144578313253,
+              "ci_low": 0.8714080973422395,
+              "ci_high": 0.9284172135003991,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8704318936877077,
+              "ci_low": 0.8412386867763735,
+              "ci_high": 0.8949275057182855,
+              "status": "inconclusive",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.18051782664114513,
+              "ci": [
+                0.16282743749116943,
+                0.2012988408444864
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.34293512927257225,
+              "ci": [
+                0.298482657456127,
+                0.3873876010890175
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7483124500133298,
+              "ci": [
+                0.7141090043819138,
+                0.7824509276458231
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7974434611602753,
+              "ci": [
+                0.7716445144261003,
+                0.8210038295148313
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.17016029593094945,
+              "ci": [
+                0.14586739243395322,
+                0.197563167947413
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8839724680432645,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "inconclusive",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.5034035314819169,
+          "conformal_quantile": 0.8711623604103064,
+          "n_pos": 389,
+          "n_error": 242,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7620452310717798,
+            "ci": [
+              0.7349185353418595,
+              0.7871997577499035
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "underconfident": {
+          "accuracy": 0.7620452310717798,
+          "accuracy_successes": 775,
+          "n": 1017,
+          "brier": 0.1751395107206332,
+          "slope": 2.286234195150477,
+          "intercept": -0.11589013130320659,
+          "intercept_ci": [
+            -0.27357560443342044,
+            0.04179534182700727
+          ],
+          "auc_error": 0.7483124500133298,
+          "average_precision": 0.4507794193216075,
+          "selective_coverage": 0.7974434611602753,
+          "selective_risk": 0.17016029593094945,
+          "global_conformal": 0.8839724680432645,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.9036144578313253,
+              "ci_low": 0.8714080973422395,
+              "ci_high": 0.9284172135003991,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8704318936877077,
+              "ci_low": 0.8412386867763735,
+              "ci_high": 0.8949275057182855,
+              "status": "inconclusive",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.1751395107206332,
+              "ci": [
+                0.16810485146249685,
+                0.18265831454215514
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 2.286234195150477,
+              "ci": [
+                1.9898843830408408,
+                2.582584007260113
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7483124500133298,
+              "ci": [
+                0.7152577772518782,
+                0.7818013862144078
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7974434611602753,
+              "ci": [
+                0.7716445144261003,
+                0.8210038295148313
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.17016029593094945,
+              "ci": [
+                0.14586739243395322,
+                0.197563167947413
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8839724680432645,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "inconclusive",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.9364018542864959,
+          "conformal_quantile": 0.5711859171982951,
+          "n_pos": 389,
+          "n_error": 242,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7620452310717798,
+            "ci": [
+              0.7349185353418595,
+              0.7871997577499035
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "random_score": {
+          "accuracy": 0.7620452310717798,
+          "accuracy_successes": 775,
+          "n": 1017,
+          "brier": 0.15681357536889604,
+          "slope": 1.0288053878177148,
+          "intercept": -0.11589013130320666,
+          "intercept_ci": [
+            -0.27357560443342055,
+            0.0417953418270072
+          ],
+          "auc_error": 0.4811516928818982,
+          "average_precision": 0.23847001406830914,
+          "selective_coverage": 0.8407079646017699,
+          "selective_risk": 0.23742690058479532,
+          "global_conformal": 0.8839724680432645,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.9036144578313253,
+              "ci_low": 0.8714080973422395,
+              "ci_high": 0.9284172135003991,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8704318936877077,
+              "ci_low": 0.8412386867763735,
+              "ci_high": 0.8949275057182855,
+              "status": "inconclusive",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:auc_error",
+            "fail:selective_risk"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.15681357536889604,
+              "ci": [
+                0.14475884014925344,
+                0.16930782669319144
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 1.0288053878177148,
+              "ci": [
+                0.8954479723683785,
+                1.162162803267051
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.4811516928818982,
+              "ci": [
+                0.4409893892517442,
+                0.525770604752562
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.8407079646017699,
+              "ci": [
+                0.8169407242655192,
+                0.8619110151577297
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.23742690058479532,
+              "ci": [
+                0.21011958712298057,
+                0.2670831079899222
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8839724680432645,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "inconclusive",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.8296279879283033,
+          "conformal_quantile": 0.6540957596629478,
+          "n_pos": 389,
+          "n_error": 242,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7620452310717798,
+            "ci": [
+              0.7349185353418595,
+              0.7871997577499035
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "raw_output": {
+          "accuracy": 0.6175024582104228,
+          "accuracy_successes": 628,
+          "n": 1017,
+          "brier": 0.19828913110556484,
+          "slope": 1.8246939499540935,
+          "intercept": -1.2000963862368819,
+          "intercept_ci": [
+            -1.3999979345036295,
+            -1.0001948379701342
+          ],
+          "auc_error": 0.781278142550718,
+          "average_precision": 0.6348349398175325,
+          "selective_coverage": 0.8180924287118977,
+          "selective_risk": 0.3076923076923077,
+          "global_conformal": 0.8780727630285152,
+          "centers": [
+            {
+              "center": 0,
+              "n": 415,
+              "estimate": 0.9132530120481928,
+              "ci_low": 0.8822422274360981,
+              "ci_high": 0.9366833893371107,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 602,
+              "estimate": 0.8538205980066446,
+              "ci_low": 0.823356175578604,
+              "ci_high": 0.8797980800328865,
+              "status": "inconclusive",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope",
+            "fail:selective_risk"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.19828913110556484,
+              "ci": [
+                0.18868178421454546,
+                0.20914013307143073
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 1.8246939499540935,
+              "ci": [
+                1.5619723218047932,
+                2.0874155781033936
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.781278142550718,
+              "ci": [
+                0.7528169717017468,
+                0.8110428410553868
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.8180924287118977,
+              "ci": [
+                0.7932007820335476,
+                0.8405900915693991
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.3076923076923077,
+              "ci": [
+                0.27727448828687634,
+                0.33987778787668793
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8780727630285152,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "inconclusive",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.9513389905481215,
+          "conformal_quantile": 0.6310535669326782,
+          "n_pos": 389,
+          "n_error": 389,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.6175024582104228,
+            "ci": [
+              0.5872442246083847,
+              0.6468763608492727
+            ],
+            "status": "fail",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 361
+        }
+      }
+    }
+  },
+  "all_images": {
+    "chex": {
+      "descriptive": {
+        "recalibration": {
+          "a": -0.6749422475861114,
+          "b": 1.0291770038209138,
+          "n": 869,
+          "n_target": 402
+        },
+        "n_calibration": 862,
+        "n_control": 2645,
+        "n_control_target": 1320,
+        "auc_control": 0.8717095483133219,
+        "auc_control_by_center": {
+          "PA": 0.8313329243040111,
+          "AP": 0.874806199930629
+        }
+      },
+      "systems": {
+        "base_recalibrated": {
+          "accuracy": 0.7931947069943289,
+          "accuracy_successes": 2098,
+          "n": 2645,
+          "brier": 0.145247849947246,
+          "slope": 1.0067208464327504,
+          "intercept": -0.003008733106388463,
+          "intercept_ci": [
+            -0.10342273191403542,
+            0.09740526570125849
+          ],
+          "auc_error": 0.7379849878791153,
+          "average_precision": 0.38430717707700296,
+          "selective_coverage": 0.789413988657845,
+          "selective_risk": 0.15229885057471265,
+          "global_conformal": 0.8869565217391304,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.8805309734513275,
+              "ci_low": 0.853948056009096,
+              "ci_high": 0.9028261080139905,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8891713268937468,
+              "ci_low": 0.8745327400093034,
+              "ci_high": 0.9022928098810988,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "pass",
+          "reasons": [],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.145247849947246,
+              "ci": [
+                0.13694015340809618,
+                0.15426396311402213
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 1.0067208464327504,
+              "ci": [
+                0.9317537484649556,
+                1.0816879444005452
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7379849878791153,
+              "ci": [
+                0.7145016353303522,
+                0.7600547497189293
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.789413988657845,
+              "ci": [
+                0.7734616066254971,
+                0.8045269305510709
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.15229885057471265,
+              "ci": [
+                0.13752652233415183,
+                0.1683482159864633
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8869565217391304,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.808384625221153,
+          "conformal_quantile": 0.6698672472771772,
+          "n_pos": 1320,
+          "n_error": 547,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7931947069943289,
+            "ci": [
+              0.7773398635319244,
+              0.8081991444111567
+            ],
+            "status": "pass",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "overconfident": {
+          "accuracy": 0.7931947069943289,
+          "accuracy_successes": 2098,
+          "n": 2645,
+          "brier": 0.16764962390720609,
+          "slope": 0.3355736154775832,
+          "intercept": -0.003008733106387241,
+          "intercept_ci": [
+            -0.10342273191403428,
+            0.09740526570125979
+          ],
+          "auc_error": 0.7379849878791153,
+          "average_precision": 0.38430717707700296,
+          "selective_coverage": 0.789413988657845,
+          "selective_risk": 0.15229885057471265,
+          "global_conformal": 0.8869565217391304,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.8805309734513275,
+              "ci_low": 0.853948056009096,
+              "ci_high": 0.9028261080139905,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8891713268937468,
+              "ci_low": 0.8745327400093034,
+              "ci_high": 0.9022928098810988,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.16764962390720609,
+              "ci": [
+                0.15509556274923483,
+                0.17970026027931732
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.3355736154775832,
+              "ci": [
+                0.31058458282165163,
+                0.36056264813351474
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7379849878791153,
+              "ci": [
+                0.7141123179228096,
+                0.7591148079624033
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.789413988657845,
+              "ci": [
+                0.7734616066254971,
+                0.8045269305510709
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.15229885057471265,
+              "ci": [
+                0.13752652233415183,
+                0.1683482159864633
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8869565217391304,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.3994548308331845,
+          "conformal_quantile": 0.8930951652570597,
+          "n_pos": 1320,
+          "n_error": 547,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7931947069943289,
+            "ci": [
+              0.7773398635319244,
+              0.8081991444111567
+            ],
+            "status": "pass",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "underconfident": {
+          "accuracy": 0.7931947069943289,
+          "accuracy_successes": 2098,
+          "n": 2645,
+          "brier": 0.1636605485063584,
+          "slope": 2.2371574365172173,
+          "intercept": -0.003008733106388363,
+          "intercept_ci": [
+            -0.10342273191403531,
+            0.09740526570125857
+          ],
+          "auc_error": 0.7379849878791153,
+          "average_precision": 0.38430717707700296,
+          "selective_coverage": 0.789413988657845,
+          "selective_risk": 0.15229885057471265,
+          "global_conformal": 0.8869565217391304,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.8805309734513275,
+              "ci_low": 0.853948056009096,
+              "ci_high": 0.9028261080139905,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8891713268937468,
+              "ci_low": 0.8745327400093034,
+              "ci_high": 0.9022928098810988,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.1636605485063584,
+              "ci": [
+                0.15880950193857854,
+                0.1684185940472875
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 2.2371574365172173,
+              "ci": [
+                2.070563885477674,
+                2.403750987556761
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7379849878791153,
+              "ci": [
+                0.7167704703863516,
+                0.7590650989268054
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.789413988657845,
+              "ci": [
+                0.7734616066254971,
+                0.8045269305510709
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.15229885057471265,
+              "ci": [
+                0.13752652233415183,
+                0.1683482159864633
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8869565217391304,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.9203915825580976,
+          "conformal_quantile": 0.5789374674869602,
+          "n_pos": 1320,
+          "n_error": 547,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7931947069943289,
+            "ci": [
+              0.7773398635319244,
+              0.8081991444111567
+            ],
+            "status": "pass",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "random_score": {
+          "accuracy": 0.7931947069943289,
+          "accuracy_successes": 2098,
+          "n": 2645,
+          "brier": 0.145247849947246,
+          "slope": 1.0067208464327504,
+          "intercept": -0.003008733106388463,
+          "intercept_ci": [
+            -0.10342273191403542,
+            0.09740526570125849
+          ],
+          "auc_error": 0.4723101831116254,
+          "average_precision": 0.1952387315161721,
+          "selective_coverage": 0.7924385633270321,
+          "selective_risk": 0.21708015267175573,
+          "global_conformal": 0.8869565217391304,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.8805309734513275,
+              "ci_low": 0.853948056009096,
+              "ci_high": 0.9028261080139905,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8891713268937468,
+              "ci_low": 0.8745327400093034,
+              "ci_high": 0.9022928098810988,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:auc_error"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.145247849947246,
+              "ci": [
+                0.1376369697836208,
+                0.1532817585654627
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 1.0067208464327504,
+              "ci": [
+                0.9317537484649556,
+                1.0816879444005452
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.4723101831116254,
+              "ci": [
+                0.4475620988803599,
+                0.49979003845430714
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7924385633270321,
+              "ci": [
+                0.776564050016203,
+                0.8074648637735755
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.21708015267175573,
+              "ci": [
+                0.19995724088009686,
+                0.23523821398887274
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8869565217391304,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.7935309799929559,
+          "conformal_quantile": 0.6698672472771772,
+          "n_pos": 1320,
+          "n_error": 547,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7931947069943289,
+            "ci": [
+              0.7773398635319244,
+              0.8081991444111567
+            ],
+            "status": "pass",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "raw_output": {
+          "accuracy": 0.7266540642722117,
+          "accuracy_successes": 1922,
+          "n": 2645,
+          "brier": 0.18051143571131276,
+          "slope": 1.1170582488119247,
+          "intercept": -1.2320554310354312,
+          "intercept_ci": [
+            -1.3765868168882434,
+            -1.0875240451826191
+          ],
+          "auc_error": 0.7345362642360497,
+          "average_precision": 0.47035394836725813,
+          "selective_coverage": 0.7841209829867675,
+          "selective_risk": 0.21166827386692383,
+          "global_conformal": 0.8930056710775047,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.8731563421828908,
+              "ci_low": 0.8459860118197845,
+              "ci_high": 0.8961219862338622,
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8998474834773768,
+              "ci_low": 0.8857915122605693,
+              "ci_high": 0.9123447320095828,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "inconclusive",
+          "reasons": [
+            "inconclusive:selective_risk",
+            "inconclusive:conformal"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.18051143571131276,
+              "ci": [
+                0.17055949060486855,
+                0.19019044249609815
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 1.1170582488119247,
+              "ci": [
+                1.0320586230309796,
+                1.2020578745928698
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7345362642360497,
+              "ci": [
+                0.7147331948788337,
+                0.7551399372284667
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7841209829867675,
+              "ci": [
+                0.7680354029315261,
+                0.799382475171924
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.21166827386692383,
+              "ci": [
+                0.19462921259891536,
+                0.2297734554105872
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8930056710775047,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "inconclusive",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.7678771284325577,
+          "conformal_quantile": 0.7815110087394714,
+          "n_pos": 1320,
+          "n_error": 723,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7266540642722117,
+            "ci": [
+              0.7093498952077044,
+              0.7433008272447483
+            ],
+            "status": "fail",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 514
+        }
+      }
+    },
+    "mimic_ch": {
+      "descriptive": {
+        "recalibration": {
+          "a": 1.160048133210669,
+          "b": 1.3038619294281468,
+          "n": 869,
+          "n_target": 402
+        },
+        "n_calibration": 862,
+        "n_control": 2645,
+        "n_control_target": 1320,
+        "auc_control": 0.8313802172670097,
+        "auc_control_by_center": {
+          "PA": 0.843114886110898,
+          "AP": 0.8149830960370759
+        }
+      },
+      "systems": {
+        "base_recalibrated": {
+          "accuracy": 0.7519848771266541,
+          "accuracy_successes": 1989,
+          "n": 2645,
+          "brier": 0.16819699499751412,
+          "slope": 0.9930928037911301,
+          "intercept": 0.005634011460383599,
+          "intercept_ci": [
+            -0.08773574746067253,
+            0.09900377038143973
+          ],
+          "auc_error": 0.7110004414523783,
+          "average_precision": 0.4040111776898483,
+          "selective_coverage": 0.831758034026465,
+          "selective_risk": 0.20863636363636365,
+          "global_conformal": 0.8967863894139887,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.9174041297935103,
+              "ci_low": 0.8942574078933174,
+              "ci_high": 0.935847585976967,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8896797153024911,
+              "ci_low": 0.8750679129639265,
+              "ci_high": 0.9027724318969399,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "inconclusive",
+          "reasons": [
+            "inconclusive:selective_risk"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.16819699499751412,
+              "ci": [
+                0.16035130995872035,
+                0.17522139991737812
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.9930928037911301,
+              "ci": [
+                0.9109873123463893,
+                1.075198295235871
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7110004414523783,
+              "ci": [
+                0.688485593086991,
+                0.7316337921765876
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.831758034026465,
+              "ci": [
+                0.8170230174135911,
+                0.8455307923479223
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.20863636363636365,
+              "ci": [
+                0.19217213555681123,
+                0.22611632849522056
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8967863894139887,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.8862585939559782,
+          "conformal_quantile": 0.6902064757428251,
+          "n_pos": 1320,
+          "n_error": 656,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7519848771266541,
+            "ci": [
+              0.7351692477670989,
+              0.7680696288209908
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "overconfident": {
+          "accuracy": 0.7519848771266541,
+          "accuracy_successes": 1989,
+          "n": 2645,
+          "brier": 0.19474965632519933,
+          "slope": 0.3310309345970443,
+          "intercept": 0.005634011460382293,
+          "intercept_ci": [
+            -0.0877357474606738,
+            0.09900377038143839
+          ],
+          "auc_error": 0.7110004414523783,
+          "average_precision": 0.4040111776898483,
+          "selective_coverage": 0.831758034026465,
+          "selective_risk": 0.20863636363636365,
+          "global_conformal": 0.8967863894139887,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.9174041297935103,
+              "ci_low": 0.8942574078933174,
+              "ci_high": 0.935847585976967,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8896797153024911,
+              "ci_low": 0.8750679129639265,
+              "ci_high": 0.9027724318969399,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.19474965632519933,
+              "ci": [
+                0.1832516391879835,
+                0.20838819738834163
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.3310309345970443,
+              "ci": [
+                0.3036624374487973,
+                0.3583994317452913
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7110004414523783,
+              "ci": [
+                0.6891287625077039,
+                0.731661277642732
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.831758034026465,
+              "ci": [
+                0.8170230174135911,
+                0.8455307923479223
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.20863636363636365,
+              "ci": [
+                0.19217213555681123,
+                0.22611632849522056
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8967863894139887,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.6188382147122305,
+          "conformal_quantile": 0.9170751241283648,
+          "n_pos": 1320,
+          "n_error": 656,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7519848771266541,
+            "ci": [
+              0.7351692477670989,
+              0.7680696288209908
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "underconfident": {
+          "accuracy": 0.7519848771266541,
+          "accuracy_successes": 1989,
+          "n": 2645,
+          "brier": 0.18428228567511135,
+          "slope": 2.2068728973136302,
+          "intercept": 0.005634011460382998,
+          "intercept_ci": [
+            -0.08773574746067317,
+            0.09900377038143918
+          ],
+          "auc_error": 0.7110004414523783,
+          "average_precision": 0.4040111776898483,
+          "selective_coverage": 0.831758034026465,
+          "selective_risk": 0.20863636363636365,
+          "global_conformal": 0.8967863894139887,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.9174041297935103,
+              "ci_low": 0.8942574078933174,
+              "ci_high": 0.935847585976967,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8896797153024911,
+              "ci_low": 0.8750679129639265,
+              "ci_high": 0.9027724318969399,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.18428228567511135,
+              "ci": [
+                0.18004148669765577,
+                0.18870168477919447
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 2.2068728973136302,
+              "ci": [
+                2.02441624965865,
+                2.3893295449686103
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7110004414523783,
+              "ci": [
+                0.6891114226033298,
+                0.731525441149516
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.831758034026465,
+              "ci": [
+                0.8170230174135911,
+                0.8455307923479223
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.20863636363636365,
+              "ci": [
+                0.19217213555681123,
+                0.22611632849522056
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8967863894139887,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.9518407727816284,
+          "conformal_quantile": 0.5891585952322334,
+          "n_pos": 1320,
+          "n_error": 656,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7519848771266541,
+            "ci": [
+              0.7351692477670989,
+              0.7680696288209908
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "random_score": {
+          "accuracy": 0.7519848771266541,
+          "accuracy_successes": 1989,
+          "n": 2645,
+          "brier": 0.16819699499751412,
+          "slope": 0.9930928037911301,
+          "intercept": 0.005634011460383599,
+          "intercept_ci": [
+            -0.08773574746067253,
+            0.09900377038143973
+          ],
+          "auc_error": 0.48811374143153197,
+          "average_precision": 0.24603830926421658,
+          "selective_coverage": 0.7697542533081285,
+          "selective_risk": 0.24705304518664048,
+          "global_conformal": 0.8967863894139887,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.9174041297935103,
+              "ci_low": 0.8942574078933174,
+              "ci_high": 0.935847585976967,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8896797153024911,
+              "ci_low": 0.8750679129639265,
+              "ci_high": 0.9027724318969399,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:auc_error",
+            "fail:selective_risk"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.16819699499751412,
+              "ci": [
+                0.1607163110970826,
+                0.175291197545904
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.9930928037911301,
+              "ci": [
+                0.9109873123463893,
+                1.075198295235871
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.48811374143153197,
+              "ci": [
+                0.4618663207693759,
+                0.5123337712702676
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7697542533081285,
+              "ci": [
+                0.7533261149572114,
+                0.7853999742334893
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.24705304518664048,
+              "ci": [
+                0.22880672817628805,
+                0.26625206889691566
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8967863894139887,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.7653657197386166,
+          "conformal_quantile": 0.6902064757428251,
+          "n_pos": 1320,
+          "n_error": 656,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7519848771266541,
+            "ci": [
+              0.7351692477670989,
+              0.7680696288209908
+            ],
+            "status": "inconclusive",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "raw_output": {
+          "accuracy": 0.6612476370510397,
+          "accuracy_successes": 1749,
+          "n": 2645,
+          "brier": 0.19067904504649288,
+          "slope": 1.9809929571676375,
+          "intercept": -0.833780860082444,
+          "intercept_ci": [
+            -0.9670608306726383,
+            -0.7005008894922498
+          ],
+          "auc_error": 0.7755484001061831,
+          "average_precision": 0.6155054386189528,
+          "selective_coverage": 0.7962192816635161,
+          "selective_risk": 0.25451092117758783,
+          "global_conformal": 0.8858223062381853,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.9292035398230089,
+              "ci_low": 0.9073825264581975,
+              "ci_high": 0.9461883329631907,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8708693441789527,
+              "ci_low": 0.8553236573575133,
+              "ci_high": 0.884969273596175,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope",
+            "fail:selective_risk"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.19067904504649288,
+              "ci": [
+                0.18410343729890027,
+                0.19625230070789176
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 1.9809929571676375,
+              "ci": [
+                1.7933312133368018,
+                2.168654700998473
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7755484001061831,
+              "ci": [
+                0.7560333796114982,
+                0.7925691807067793
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7962192816635161,
+              "ci": [
+                0.7804439381402696,
+                0.811135446416022
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.25451092117758783,
+              "ci": [
+                0.23636604260642938,
+                0.27354974008232136
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.8858223062381853,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.9215394427663544,
+          "conformal_quantile": 0.6438463926315308,
+          "n_pos": 1320,
+          "n_error": 896,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.6612476370510397,
+            "ci": [
+              0.6429885973678195,
+              0.6790389808239587
+            ],
+            "status": "fail",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 650
+        }
+      }
+    },
+    "mimic_nb": {
+      "descriptive": {
+        "recalibration": {
+          "a": 1.0812964375450205,
+          "b": 1.2665456312177557,
+          "n": 869,
+          "n_target": 402
+        },
+        "n_calibration": 862,
+        "n_control": 2645,
+        "n_control_target": 1320,
+        "auc_control": 0.8541332189822756,
+        "auc_control_by_center": {
+          "PA": 0.8539573586931514,
+          "AP": 0.8467516809935937
+        }
+      },
+      "systems": {
+        "base_recalibrated": {
+          "accuracy": 0.7758034026465028,
+          "accuracy_successes": 2052,
+          "n": 2645,
+          "brier": 0.15540554413983854,
+          "slope": 1.0084883325553486,
+          "intercept": -0.023850772472554994,
+          "intercept_ci": [
+            -0.12063981582037545,
+            0.07293827087526547
+          ],
+          "auc_error": 0.7244780726408488,
+          "average_precision": 0.39570809698638704,
+          "selective_coverage": 0.77882797731569,
+          "selective_risk": 0.16553398058252428,
+          "global_conformal": 0.897164461247637,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.9056047197640118,
+              "ci_low": 0.8812551390461691,
+              "ci_high": 0.925383989273012,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8942552109811897,
+              "ci_low": 0.8798886858327616,
+              "ci_high": 0.9070848137622834,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "pass",
+          "reasons": [],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.15540554413983854,
+              "ci": [
+                0.14734240228389606,
+                0.16365376057266004
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 1.0084883325553486,
+              "ci": [
+                0.9312550122404202,
+                1.085721652870277
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7244780726408488,
+              "ci": [
+                0.7032907486387001,
+                0.7473014565401639
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.77882797731569,
+              "ci": [
+                0.762613020039401,
+                0.7942341989909307
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.16553398058252428,
+              "ci": [
+                0.15010985745305416,
+                0.18220319687270237
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.897164461247637,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.8280231598476018,
+          "conformal_quantile": 0.6943107081725568,
+          "n_pos": 1320,
+          "n_error": 593,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7758034026465028,
+            "ci": [
+              0.7595161928242388,
+              0.7912906495928828
+            ],
+            "status": "pass",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "overconfident": {
+          "accuracy": 0.7758034026465028,
+          "accuracy_successes": 2052,
+          "n": 2645,
+          "brier": 0.17850205080282408,
+          "slope": 0.33616277751844453,
+          "intercept": -0.023850772472558502,
+          "intercept_ci": [
+            -0.12063981581161817,
+            0.07293827086650118
+          ],
+          "auc_error": 0.7244780726408488,
+          "average_precision": 0.39570809698638704,
+          "selective_coverage": 0.77882797731569,
+          "selective_risk": 0.16553398058252428,
+          "global_conformal": 0.897164461247637,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.9056047197640118,
+              "ci_low": 0.8812551390461691,
+              "ci_high": 0.925383989273012,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8942552109811897,
+              "ci_low": 0.8798886858327616,
+              "ci_high": 0.9070848137622834,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.17850205080282408,
+              "ci": [
+                0.16666086420780654,
+                0.19003742492473993
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 0.33616277751844453,
+              "ci": [
+                0.3104183374193738,
+                0.36190721761751526
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7244780726408488,
+              "ci": [
+                0.7019998493969015,
+                0.7469350512438793
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.77882797731569,
+              "ci": [
+                0.762613020039401,
+                0.7942341989909307
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.16553398058252428,
+              "ci": [
+                0.15010985745305416,
+                0.18220319687270237
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.897164461247637,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.44863501651742743,
+          "conformal_quantile": 0.9213658496310069,
+          "n_pos": 1320,
+          "n_error": 593,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7758034026465028,
+            "ci": [
+              0.7595161928242388,
+              0.7912906495928828
+            ],
+            "status": "pass",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "underconfident": {
+          "accuracy": 0.7758034026465028,
+          "accuracy_successes": 2052,
+          "n": 2645,
+          "brier": 0.17249138500009523,
+          "slope": 2.2410851834563212,
+          "intercept": -0.0238507724725552,
+          "intercept_ci": [
+            -0.12063981582037558,
+            0.0729382708752652
+          ],
+          "auc_error": 0.7244780726408488,
+          "average_precision": 0.39570809698638704,
+          "selective_coverage": 0.77882797731569,
+          "selective_risk": 0.16553398058252428,
+          "global_conformal": 0.897164461247637,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.9056047197640118,
+              "ci_low": 0.8812551390461691,
+              "ci_high": 0.925383989273012,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8942552109811897,
+              "ci_low": 0.8798886858327616,
+              "ci_high": 0.9070848137622834,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.17249138500009523,
+              "ci": [
+                0.16797318114527024,
+                0.17739291178516262
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 2.2410851834563212,
+              "ci": [
+                2.0694555827564804,
+                2.412714784156162
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7244780726408488,
+              "ci": [
+                0.7015699535060693,
+                0.746211098117332
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.77882797731569,
+              "ci": [
+                0.762613020039401,
+                0.7942341989909307
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.16553398058252428,
+              "ci": [
+                0.15010985745305416,
+                0.18220319687270237
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.897164461247637,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.9283000978317899,
+          "conformal_quantile": 0.5912554249344433,
+          "n_pos": 1320,
+          "n_error": 593,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7758034026465028,
+            "ci": [
+              0.7595161928242388,
+              0.7912906495928828
+            ],
+            "status": "pass",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "random_score": {
+          "accuracy": 0.7758034026465028,
+          "accuracy_successes": 2052,
+          "n": 2645,
+          "brier": 0.15540554413983854,
+          "slope": 1.0084883325553486,
+          "intercept": -0.023850772472554994,
+          "intercept_ci": [
+            -0.12063981582037545,
+            0.07293827087526547
+          ],
+          "auc_error": 0.48722917467925014,
+          "average_precision": 0.21814878359906123,
+          "selective_coverage": 0.7954631379962193,
+          "selective_risk": 0.22195817490494296,
+          "global_conformal": 0.897164461247637,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.9056047197640118,
+              "ci_low": 0.8812551390461691,
+              "ci_high": 0.925383989273012,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8942552109811897,
+              "ci_low": 0.8798886858327616,
+              "ci_high": 0.9070848137622834,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:auc_error",
+            "fail:selective_risk"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.15540554413983854,
+              "ci": [
+                0.14770633337822056,
+                0.1630149840305283
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 1.0084883325553486,
+              "ci": [
+                0.9312550122404202,
+                1.085721652870277
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.48722917467925014,
+              "ci": [
+                0.46063331696413207,
+                0.5135434226841541
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.7954631379962193,
+              "ci": [
+                0.7796677957357858,
+                0.8104014946672031
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.22195817490494296,
+              "ci": [
+                0.2047171474433425,
+                0.24021264312489152
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.897164461247637,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.8044721874510419,
+          "conformal_quantile": 0.6943107081725568,
+          "n_pos": 1320,
+          "n_error": 593,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.7758034026465028,
+            "ci": [
+              0.7595161928242388,
+              0.7912906495928828
+            ],
+            "status": "pass",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 0
+        },
+        "raw_output": {
+          "accuracy": 0.6892249527410208,
+          "accuracy_successes": 1823,
+          "n": 2645,
+          "brier": 0.1776478606662117,
+          "slope": 1.887411483329432,
+          "intercept": -0.8357402267696962,
+          "intercept_ci": [
+            -0.9582228271801778,
+            -0.7132576263592145
+          ],
+          "auc_error": 0.7841029665546885,
+          "average_precision": 0.58343189532161,
+          "selective_coverage": 0.766351606805293,
+          "selective_risk": 0.20966946225949679,
+          "global_conformal": 0.9013232514177694,
+          "centers": [
+            {
+              "center": 0,
+              "n": 678,
+              "estimate": 0.9100294985250738,
+              "ci_low": 0.886118013786427,
+              "ci_high": 0.9293208141144181,
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "center": 1,
+              "n": 1967,
+              "estimate": 0.8983223182511438,
+              "ci_low": 0.8841804322871388,
+              "ci_high": 0.9109114270716202,
+              "status": "pass",
+              "reason": ""
+            }
+          ],
+          "decision": "fail",
+          "reasons": [
+            "fail:slope"
+          ],
+          "components": [
+            {
+              "name": "brier",
+              "estimate": 0.1776478606662117,
+              "ci": [
+                0.17179293042840355,
+                0.18380511754258103
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "slope",
+              "estimate": 1.887411483329432,
+              "ci": [
+                1.7265766776109686,
+                2.0482462890478956
+              ],
+              "status": "fail",
+              "reason": ""
+            },
+            {
+              "name": "auc_error",
+              "estimate": 0.7841029665546885,
+              "ci": [
+                0.7681079093545755,
+                0.8028586999222425
+              ],
+              "status": "pass",
+              "reason": ""
+            },
+            {
+              "name": "selective_coverage",
+              "estimate": 0.766351606805293,
+              "ci": [
+                0.7498462516777435,
+                0.7820844138230956
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "selective_risk",
+              "estimate": 0.20966946225949679,
+              "ci": [
+                0.1925056902148301,
+                0.22793158967018273
+              ],
+              "status": "inconclusive",
+              "reason": ""
+            },
+            {
+              "name": "conformal",
+              "estimate": 0.9013232514177694,
+              "ci": [
+                null,
+                null
+              ],
+              "status": "pass",
+              "reason": "local_aggregate"
+            }
+          ],
+          "decision_violation": false,
+          "tau": 0.9209201494405221,
+          "conformal_quantile": 0.6422988176345825,
+          "n_pos": 1320,
+          "n_error": 822,
+          "accuracy_criterion": {
+            "name": "accuracy",
+            "estimate": 0.6892249527410208,
+            "ci": [
+              0.6713236158403281,
+              0.7065774460236464
+            ],
+            "status": "fail",
+            "reason": ""
+          },
+          "binary_results_different_from_base": 683
+        }
+      }
+    }
+  },
+  "protocol_commit": "a36af38a1cffe6a655bcfb3881f7b566a89b72ab 2026-12-12T19:22:54+01:00",
+  "protocol_sha256": "b7fde6d49deb4ed59f420bd2d6441a07154a125d5883e2189d209230cbc180c1",
+  "scores_sha256": "3c6c1f93c970cbc661110e4a2d95a91cb3d0920f3b6b2f30a2e43ab1942439a4"
+}

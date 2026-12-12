@@ -1,0 +1,11 @@
+{
+  "metadata_rows": 112120,
+  "images_in_archives": 39998,
+  "images_kept": 24999,
+  "excluded": {
+    "not_in_metadata": 14999,
+    "other_view": 0
+  },
+  "patients": 6585,
+  "metadata_sha256": "dc1d2df67fdc1c5a7601d48699cda2b13dc2c4841488b4183dcf04884dbaca11"
+}
